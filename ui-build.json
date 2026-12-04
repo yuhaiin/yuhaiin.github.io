@@ -1,6 +1,6 @@
 {
-  "version": "ui-2000000001594-fe0c5c336f46",
-  "buildNumber": 2000000001594,
+  "version": "ui-2000000001595-ed6be9ac510f",
+  "buildNumber": 2000000001595,
   "apiContract": 1,
   "requiredCapabilities": [
     "rpc.v2",
