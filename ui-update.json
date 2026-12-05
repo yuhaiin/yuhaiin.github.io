@@ -1,6 +1,6 @@
 {
-  "version": "ui-2000000001596-8a22daf91049",
-  "buildNumber": 2000000001596,
+  "version": "ui-2000000001598-71e0515a6772",
+  "buildNumber": 2000000001598,
   "apiContract": 1,
   "requiredCapabilities": [
     "rpc.v2",
@@ -11,6 +11,6 @@
   ],
   "minAndroidBridge": 0,
   "url": "https://yuhaiin.github.io/frontend.tar.gz",
-  "sha256": "52d74a436d91272b5cefb96f96beccb1f7f07afd065057b1194b74ff95635648",
-  "size": 1784044
+  "sha256": "57328e77b32b8988945e4b9247966addc8ecd2686c889a994c754f068bbb833d",
+  "size": 1792221
 }
